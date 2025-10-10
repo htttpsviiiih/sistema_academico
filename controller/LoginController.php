@@ -31,4 +31,13 @@ class LoginController
 
         return $erros;
     }
+    public function deslogar(){
+        $this->loginService->deslogar();
+    }
+    public function getNomeUsuarioLogado(){
+        return $this->loginService->getNomeUsuarioLogado();
+    }
+    public function log(){
+        return $this->loginService->log();
+    }
 }

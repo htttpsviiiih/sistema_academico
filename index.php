@@ -1,10 +1,11 @@
 <?php
+
+include_once(__DIR__ . "/view/login/validar.php");
 include_once(__DIR__ . "/util/config.php");
-session_start();
-$nome = $_SESSION[SESSAO_USUARIO_NOME];
-echo $nome;
+
 //Inclusão do HTML do header
 include_once(__DIR__ . "/view/include/header.php");
+include_once(__DIR__ . "/view/include/menu.php");
 ?>
 
 <div class="row mt-3 justify-content-center">
@@ -19,7 +20,7 @@ include_once(__DIR__ . "/view/include/header.php");
 			</div>
 			<ul class="list-group list-group-flush">
 				<li class="list-group-item">
-					<a href="view/alunos/listar.php" 
+					<a href="<?= URL_BASE ?>/view/alunos/listar.php" 
 						class="card-link">
 						Listagem de Alunos</a>
 				</li>
