@@ -1,5 +1,5 @@
 <?php
-require_once(__DIR__."/../../controller/LoginController.php");
+require_once(__DIR__ . "/../../controller/LoginController.php");
 $loginCont = new LoginController();
 $nome = $loginCont->getNomeUsuarioLogado();
 
@@ -7,6 +7,11 @@ $nome = $loginCont->getNomeUsuarioLogado();
 ?>
 <nav class="navbar navbar-expand-md bg-success px-3">
     <a class="navbar-brand" href="<?= URL_BASE ?>">Sistema Acadêmico</a>
+    <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navSite">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navSite">
     <ul class="navbar-nav ms-auto">
         <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#"
@@ -19,10 +24,10 @@ $nome = $loginCont->getNomeUsuarioLogado();
 
         <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#"
-                id="navDropDown" data-bs-toggle="dropdown"><?= $nome?></a>
+                id="navDropDown" data-bs-toggle="dropdown"><?= $nome ?></a>
             <div class="dropdown-menu">
                 <a class="dropdown-item" href="<?= URL_BASE ?>/view/login/deslogar.php">Sair</a>
-               
+
             </div>
         </li>
 
@@ -30,4 +35,5 @@ $nome = $loginCont->getNomeUsuarioLogado();
             <a class="nav-link" href="#">Sobre</a>
         </li>
     </ul>
+</div>
 </nav>
